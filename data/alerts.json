@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-11-27 22:16:00 (Hora Colombia)",
+ "checked_at": "2026-12-02 04:30:28 (Hora Colombia)",
  "regime": {
-  "regime": "NEUTRAL",
-  "icon": "🟡",
-  "advice": "Mercado en transición — solo señales de máxima calidad (RS alto).",
-  "spy_price": 728.32,
-  "spy_sma200": 730.98,
-  "spy_vs_sma200_pct": -0.36,
-  "drawdown_52w_pct": -6.52,
-  "realized_vol_20d": 32.4
+  "regime": "BULL",
+  "icon": "🟢",
+  "advice": "Mercado alcista — señales LONG operan con criterios normales.",
+  "spy_price": 739.05,
+  "spy_sma200": 731.58,
+  "spy_vs_sma200_pct": 1.02,
+  "drawdown_52w_pct": -5.14,
+  "realized_vol_20d": 32.2
  },
- "confirmed": 1,
- "session_ref": "2026-11-27",
+ "confirmed": 0,
+ "session_ref": "2026-12-01",
  "reglas": {
   "bracket": "ALBA 2/4",
   "max_nuevas": 5,
@@ -23,85 +23,10 @@
    "IMPULSO"
   ]
  },
- "signals": [
-  {
-   "ticker": "SRLN",
-   "name": "State Street Blackston",
-   "sector": "ETF",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "setup_desc": "Tendencia alcista intacta; el precio volvió a la EMA20 en los últimos 3 días y hoy gira al alza (vela verde, RSI subiendo, RSI 40–60). Es la entrada más temprana.",
-   "composite": 0,
-   "prob": 33.6,
-   "stats": {
-    "calibrada": true,
-    "fuente": "backtest del protocolo (2022-09-29 → 2026-11-27)",
-    "n": 10480,
-    "p_tp": 33.6,
-    "p_tp_ic95": [
-     32.7,
-     34.5
-    ],
-    "acierto": 38.3,
-    "ret_medio": 0.313,
-    "ret_medio_oos": 0.515,
-    "dias_medios": 15.0,
-    "le_gana_al_azar": false,
-    "en_vivo": {
-     "n": 22,
-     "acierto": 13.6,
-     "p_tp": 13.6,
-     "expectativa_pct": -2.74
-    }
-   },
-   "sizing": {
-    "stop_pct": 0.75,
-    "objetivo_pct": 1.47,
-    "riesgo_pct_capital": 1.0,
-    "posicion_pct_capital": 100.0,
-    "acciones_por_10k": 333
-   },
-   "reglas": {
-    "bracket": "ALBA 2/4",
-    "fill_window": 5,
-    "expiry": 45
-   },
-   "fg": {
-    "earliness": 100,
-    "earliness_lab": "TEMPRANO",
-    "not_temprano": false,
-    "fase": "Acumulación",
-    "markov": 2,
-    "markov_lab": "BULLISH",
-    "dif_ema": -1.9,
-    "calidad": null,
-    "upside": 1.1
-   },
-   "buffett": 0,
-   "mos": null,
-   "rs_rank": 70,
-   "asof": "2026-11-27",
-   "price": 40.16,
-   "live": null,
-   "status": {
-    "icon": "❔",
-    "label": "SIN COTIZACIÓN",
-    "note": "no se pudo validar el precio actual — verifica antes de operar"
-   },
-   "max_chase": 40.19,
-   "zones": {
-    "entry": 40.12,
-    "sl": 39.82,
-    "tp": 40.71,
-    "tp1": null,
-    "tp2": 40.71,
-    "atr": 0.1474
-   }
-  }
- ],
+ "signals": [],
  "watchlist": [
   {
-   "ticker": "QNST",
+   "ticker": "EPC",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -109,31 +34,7 @@
    ]
   },
   {
-   "ticker": "CAKE",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "WAT",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "PDM",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "DHR",
+   "ticker": "CART",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -141,7 +42,7 @@
    ]
   },
   {
-   "ticker": "BKLN",
+   "ticker": "EXEL",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -149,7 +50,7 @@
    ]
   },
   {
-   "ticker": "SLS",
+   "ticker": "ELAN",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -157,7 +58,7 @@
    ]
   },
   {
-   "ticker": "SYNA",
+   "ticker": "EGP",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -165,7 +66,7 @@
    ]
   },
   {
-   "ticker": "H",
+   "ticker": "FTS",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -173,7 +74,7 @@
    ]
   },
   {
-   "ticker": "XMTR",
+   "ticker": "AMRX",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -181,7 +82,7 @@
    ]
   },
   {
-   "ticker": "HAE",
+   "ticker": "VAC",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -189,7 +90,7 @@
    ]
   },
   {
-   "ticker": "TS",
+   "ticker": "ULCC",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -197,7 +98,7 @@
    ]
   },
   {
-   "ticker": "HHH",
+   "ticker": "PAYO",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -205,7 +106,7 @@
    ]
   },
   {
-   "ticker": "CSHI",
+   "ticker": "SENEA",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -213,7 +114,7 @@
    ]
   },
   {
-   "ticker": "PEB",
+   "ticker": "FIZZ",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -221,47 +122,7 @@
    ]
   },
   {
-   "ticker": "EXTR",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SBH",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "RLJ",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "EVER",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "DFIN",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "FTSL",
+   "ticker": "SWBI",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -277,15 +138,7 @@
    ]
   },
   {
-   "ticker": "RCEL",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "FLGT",
+   "ticker": "CLMB",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -299,12 +152,84 @@
    "failed": [
     "Calidad"
    ]
+  },
+  {
+   "ticker": "CLOZ",
+   "setup": "RUPTURA",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "BBY",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "TOST",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Technology"
+   ]
+  },
+  {
+   "ticker": "ADP",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "AMGN",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ROKU",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: dato desactualizado, vela 2026-11-06 ≠ sesión 2026-12-01, ya tiene una alerta abierta"
+   ]
+  },
+  {
+   "ticker": "MANH",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "PBA",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "CME",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
   }
  ],
  "universo": {
   "snapshot": 1130,
-  "listado_candidatos": 28,
-  "listado_setups": 84,
+  "listado_candidatos": 45,
+  "listado_setups": 115,
   "listado_cobertura_pct": 100.0
  }
 }
