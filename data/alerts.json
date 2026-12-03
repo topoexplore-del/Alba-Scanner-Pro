@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-02 04:30:28 (Hora Colombia)",
+ "checked_at": "2026-12-03 09:05:12 (Hora Colombia)",
  "regime": {
   "regime": "BULL",
   "icon": "🟢",
   "advice": "Mercado alcista — señales LONG operan con criterios normales.",
-  "spy_price": 739.05,
-  "spy_sma200": 731.58,
-  "spy_vs_sma200_pct": 1.02,
-  "drawdown_52w_pct": -5.14,
+  "spy_price": 738.86,
+  "spy_sma200": 731.88,
+  "spy_vs_sma200_pct": 0.95,
+  "drawdown_52w_pct": -5.16,
   "realized_vol_20d": 32.2
  },
- "confirmed": 0,
- "session_ref": "2026-12-01",
+ "confirmed": 3,
+ "session_ref": "2026-12-02",
  "reglas": {
   "bracket": "ALBA 2/4",
   "max_nuevas": 5,
@@ -23,10 +23,233 @@
    "IMPULSO"
   ]
  },
- "signals": [],
+ "signals": [
+  {
+   "ticker": "XLP",
+   "name": "State Street Consumer ",
+   "sector": "ETF",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "setup_desc": "Tendencia alcista intacta; el precio volvió a la EMA20 en los últimos 3 días y hoy gira al alza (vela verde, RSI subiendo, RSI 40–60). Es la entrada más temprana.",
+   "composite": 15,
+   "prob": 33.6,
+   "stats": {
+    "calibrada": true,
+    "fuente": "backtest del protocolo (2022-10-05 → 2026-12-02)",
+    "n": 10468,
+    "p_tp": 33.6,
+    "p_tp_ic95": [
+     32.7,
+     34.5
+    ],
+    "acierto": 38.4,
+    "ret_medio": 0.317,
+    "ret_medio_oos": 0.567,
+    "dias_medios": 15.0,
+    "le_gana_al_azar": false,
+    "en_vivo": {
+     "n": 23,
+     "acierto": 13.0,
+     "p_tp": 13.0,
+     "expectativa_pct": -2.64
+    }
+   },
+   "sizing": {
+    "stop_pct": 3.17,
+    "objetivo_pct": 6.32,
+    "riesgo_pct_capital": 1.0,
+    "posicion_pct_capital": 31.6,
+    "acciones_por_10k": 34
+   },
+   "reglas": {
+    "bracket": "ALBA 2/4",
+    "fill_window": 5,
+    "expiry": 45
+   },
+   "fg": {
+    "earliness": 75,
+    "earliness_lab": "TEMPRANO",
+    "not_temprano": false,
+    "fase": "Acumulación",
+    "markov": 3,
+    "markov_lab": "STRONG",
+    "dif_ema": -8.18,
+    "calidad": "BUENO",
+    "upside": 4.7
+   },
+   "buffett": 0,
+   "mos": null,
+   "rs_rank": 84,
+   "asof": "2026-12-02",
+   "price": 91.67,
+   "live": null,
+   "status": {
+    "icon": "❔",
+    "label": "SIN COTIZACIÓN",
+    "note": "no se pudo validar el precio actual — verifica antes de operar"
+   },
+   "max_chase": 91.96,
+   "zones": {
+    "entry": 91.24,
+    "sl": 88.35,
+    "tp": 97.01,
+    "tp1": null,
+    "tp2": 97.01,
+    "atr": 1.4424
+   }
+  },
+  {
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "sector": "Energy",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "setup_desc": "Momentum confirmado (réplica técnica del 4/4 de FigAnd) con filtro anti-extensión.",
+   "composite": 100,
+   "prob": 34.0,
+   "stats": {
+    "calibrada": true,
+    "fuente": "backtest del protocolo (2022-10-05 → 2026-12-02)",
+    "n": 7714,
+    "p_tp": 34.0,
+    "p_tp_ic95": [
+     32.9,
+     35.1
+    ],
+    "acierto": 38.1,
+    "ret_medio": 0.372,
+    "ret_medio_oos": 0.972,
+    "dias_medios": 15.0,
+    "le_gana_al_azar": false,
+    "en_vivo": {
+     "n": 16,
+     "acierto": 12.5,
+     "p_tp": 12.5,
+     "expectativa_pct": -1.21
+    }
+   },
+   "sizing": {
+    "stop_pct": 6.94,
+    "objetivo_pct": 13.86,
+    "riesgo_pct_capital": 1.0,
+    "posicion_pct_capital": 14.4,
+    "acciones_por_10k": 30
+   },
+   "reglas": {
+    "bracket": "ALBA 2/4",
+    "fill_window": 5,
+    "expiry": 45
+   },
+   "fg": {
+    "earliness": 90,
+    "earliness_lab": "TEMPRANO",
+    "not_temprano": false,
+    "fase": "Señal máxima",
+    "markov": 3,
+    "markov_lab": "STRONG",
+    "dif_ema": -16.8,
+    "calidad": "EXCELENTE",
+    "upside": 19.3
+   },
+   "buffett": 95,
+   "mos": 12.6,
+   "rs_rank": 84,
+   "asof": "2026-12-02",
+   "price": 48.02,
+   "live": null,
+   "status": {
+    "icon": "❔",
+    "label": "SIN COTIZACIÓN",
+    "note": "no se pudo validar el precio actual — verifica antes de operar"
+   },
+   "max_chase": 48.35,
+   "zones": {
+    "entry": 47.53,
+    "sl": 44.23,
+    "tp": 54.12,
+    "tp1": null,
+    "tp2": 54.12,
+    "atr": 1.6484
+   }
+  },
+  {
+   "ticker": "SEZL",
+   "name": "Sezzle Inc.",
+   "sector": "Financial Services",
+   "setup": "IMPULSO",
+   "origen": "Universo principal",
+   "setup_desc": "Momentum confirmado (réplica técnica del 4/4 de FigAnd) con filtro anti-extensión.",
+   "composite": 85,
+   "prob": 34.0,
+   "stats": {
+    "calibrada": true,
+    "fuente": "backtest del protocolo (2022-10-05 → 2026-12-02)",
+    "n": 7714,
+    "p_tp": 34.0,
+    "p_tp_ic95": [
+     32.9,
+     35.1
+    ],
+    "acierto": 38.1,
+    "ret_medio": 0.372,
+    "ret_medio_oos": 0.972,
+    "dias_medios": 15.0,
+    "le_gana_al_azar": false,
+    "en_vivo": {
+     "n": 16,
+     "acierto": 12.5,
+     "p_tp": 12.5,
+     "expectativa_pct": -1.21
+    }
+   },
+   "sizing": {
+    "stop_pct": 13.41,
+    "objetivo_pct": 26.83,
+    "riesgo_pct_capital": 1.0,
+    "posicion_pct_capital": 7.5,
+    "acciones_por_10k": 4
+   },
+   "reglas": {
+    "bracket": "ALBA 2/4",
+    "fill_window": 5,
+    "expiry": 45
+   },
+   "fg": {
+    "earliness": 10,
+    "earliness_lab": "EXTENDIDO",
+    "not_temprano": true,
+    "fase": "Señal máxima",
+    "markov": 3,
+    "markov_lab": "STRONG",
+    "dif_ema": -28.41,
+    "calidad": "EXCELENTE",
+    "upside": 25.7
+   },
+   "buffett": 85,
+   "mos": -80.0,
+   "rs_rank": 98,
+   "asof": "2026-12-02",
+   "price": 155.15,
+   "live": null,
+   "status": {
+    "icon": "❔",
+    "label": "SIN COTIZACIÓN",
+    "note": "no se pudo validar el precio actual — verifica antes de operar"
+   },
+   "max_chase": 157.19,
+   "zones": {
+    "entry": 152.09,
+    "sl": 131.69,
+    "tp": 192.9,
+    "tp1": null,
+    "tp2": 192.9,
+    "atr": 10.2017
+   }
+  }
+ ],
  "watchlist": [
   {
-   "ticker": "EPC",
+   "ticker": "KMB",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -34,202 +257,202 @@
    ]
   },
   {
-   "ticker": "CART",
+   "ticker": "WM",
    "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "EXEL",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "ELAN",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "EGP",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "FTS",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "AMRX",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "VAC",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "ULCC",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "PAYO",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SENEA",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "FIZZ",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SWBI",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "RNW",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "CLMB",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "RISR",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "CLOZ",
-   "setup": "RUPTURA",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "BBY",
-   "setup": "IMPULSO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "TOST",
-   "setup": "IMPULSO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en Technology"
-   ]
-  },
-  {
-   "ticker": "ADP",
-   "setup": "IMPULSO",
+   "ticker": "MDLZ",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "AMGN",
-   "setup": "IMPULSO",
+   "ticker": "MCO",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "ROKU",
-   "setup": "IMPULSO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: dato desactualizado, vela 2026-11-06 ≠ sesión 2026-12-01, ya tiene una alerta abierta"
-   ]
-  },
-  {
-   "ticker": "MANH",
-   "setup": "IMPULSO",
+   "ticker": "LLY",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "PBA",
-   "setup": "IMPULSO",
+   "ticker": "CL",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "CME",
-   "setup": "IMPULSO",
+   "ticker": "UL",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ALL",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "CINF",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "AIG",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "CB",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ERIE",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "VRTX",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "TMO",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "PSA",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "BDX",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "BRK/B",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "SJM",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "WELL",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ACHC",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "BIIB",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "EWL",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en ETF"
+   ]
+  },
+  {
+   "ticker": "XLV",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en ETF"
+   ]
+  },
+  {
+   "ticker": "CNNE",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "DHR",
+   "setup": "RETROCESO",
+   "origen": "Listado",
    "failed": [
     "Calidad"
    ]
   }
  ],
  "universo": {
-  "snapshot": 1130,
-  "listado_candidatos": 45,
-  "listado_setups": 115,
+  "snapshot": 1128,
+  "listado_candidatos": 85,
+  "listado_setups": 212,
   "listado_cobertura_pct": 100.0
  }
 }
