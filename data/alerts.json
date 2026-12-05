@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04 22:08:12 (Hora Colombia)",
+ "checked_at": "2026-12-04 22:46:09 (Hora Colombia)",
  "regime": {
   "regime": "NEUTRAL",
   "icon": "🟡",
@@ -227,7 +227,7 @@
   }
  ],
  "universo": {
-  "snapshot": 1127,
+  "snapshot": 1128,
   "listado_candidatos": 81,
   "listado_setups": 232,
   "listado_cobertura_pct": 100.0
