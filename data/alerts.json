@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-04 15:25:17 (Hora Colombia)",
+ "checked_at": "2026-12-04 22:08:12 (Hora Colombia)",
  "regime": {
-  "regime": "BULL",
-  "icon": "🟢",
-  "advice": "Mercado alcista — señales LONG operan con criterios normales.",
-  "spy_price": 739.18,
-  "spy_sma200": 732.18,
-  "spy_vs_sma200_pct": 0.96,
-  "drawdown_52w_pct": -5.12,
-  "realized_vol_20d": 31.5
+  "regime": "NEUTRAL",
+  "icon": "🟡",
+  "advice": "Mercado en transición — solo señales de máxima calidad (RS alto).",
+  "spy_price": 728.08,
+  "spy_sma200": 732.42,
+  "spy_vs_sma200_pct": -0.59,
+  "drawdown_52w_pct": -6.55,
+  "realized_vol_20d": 27.8
  },
- "confirmed": 1,
- "session_ref": "2026-12-03",
+ "confirmed": 0,
+ "session_ref": "2026-12-04",
  "reglas": {
   "bracket": "ALBA 2/4",
   "max_nuevas": 5,
@@ -23,85 +23,18 @@
    "IMPULSO"
   ]
  },
- "signals": [
-  {
-   "ticker": "BF-B",
-   "name": "Brown Forman Inc",
-   "sector": "Consumer Defensive",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "setup_desc": "Tendencia alcista intacta; el precio volvió a la EMA20 en los últimos 3 días y hoy gira al alza (vela verde, RSI subiendo, RSI 40–60). Es la entrada más temprana.",
-   "composite": 69,
-   "prob": 33.6,
-   "stats": {
-    "calibrada": true,
-    "fuente": "backtest del protocolo (2022-10-06 → 2026-12-04)",
-    "n": 10464,
-    "p_tp": 33.6,
-    "p_tp_ic95": [
-     32.7,
-     34.5
-    ],
-    "acierto": 38.4,
-    "ret_medio": 0.322,
-    "ret_medio_oos": 0.578,
-    "dias_medios": 15.0,
-    "le_gana_al_azar": false,
-    "en_vivo": {
-     "n": 24,
-     "acierto": 12.5,
-     "p_tp": 12.5,
-     "expectativa_pct": -2.8
-    }
-   },
-   "sizing": {
-    "stop_pct": 6.72,
-    "objetivo_pct": 13.48,
-    "riesgo_pct_capital": 1.0,
-    "posicion_pct_capital": 14.9,
-    "acciones_por_10k": 50
-   },
-   "reglas": {
-    "bracket": "ALBA 2/4",
-    "fill_window": 5,
-    "expiry": 45
-   },
-   "fg": {
-    "earliness": 90,
-    "earliness_lab": "TEMPRANO",
-    "not_temprano": false,
-    "fase": "Señal activa",
-    "markov": 3,
-    "markov_lab": "STRONG",
-    "dif_ema": -10.89,
-    "calidad": "REGULAR",
-    "upside": 15.5
-   },
-   "buffett": 95,
-   "mos": -41.3,
-   "rs_rank": 84,
-   "asof": "2026-12-03",
-   "price": 29.61,
-   "live": null,
-   "status": {
-    "icon": "❔",
-    "label": "SIN COTIZACIÓN",
-    "note": "no se pudo validar el precio actual — verifica antes de operar"
-   },
-   "max_chase": 29.8,
-   "zones": {
-    "entry": 29.31,
-    "sl": 27.34,
-    "tp": 33.26,
-    "tp1": null,
-    "tp2": 33.26,
-    "atr": 0.9873
-   }
-  }
- ],
+ "signals": [],
  "watchlist": [
   {
-   "ticker": "KMB",
+   "ticker": "GRMN",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Technology"
+   ]
+  },
+  {
+   "ticker": "MCO",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -109,39 +42,7 @@
    ]
   },
   {
-   "ticker": "KFRC",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "FMX",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en Consumer Defensive"
-   ]
-  },
-  {
-   "ticker": "PAYC",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "ITW",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "BMI",
+   "ticker": "CHE",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -149,7 +50,7 @@
    ]
   },
   {
-   "ticker": "MHK",
+   "ticker": "TRV",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -157,7 +58,7 @@
    ]
   },
   {
-   "ticker": "KTB",
+   "ticker": "DG",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -165,7 +66,7 @@
    ]
   },
   {
-   "ticker": "PSA",
+   "ticker": "KO",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -173,7 +74,7 @@
    ]
   },
   {
-   "ticker": "ZBH",
+   "ticker": "SWK",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -181,7 +82,7 @@
    ]
   },
   {
-   "ticker": "ESS",
+   "ticker": "ABBV",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -189,7 +90,7 @@
    ]
   },
   {
-   "ticker": "GPN",
+   "ticker": "CUZ",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -197,11 +98,35 @@
    ]
   },
   {
-   "ticker": "XLP",
+   "ticker": "TRI",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Riesgo: ya tiene una alerta abierta"
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "MCK",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "GLOB",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "XLV",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en ETF"
    ]
   },
   {
@@ -213,7 +138,15 @@
    ]
   },
   {
-   "ticker": "COR",
+   "ticker": "JMST",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: ETF apalancado o inverso"
+   ]
+  },
+  {
+   "ticker": "RSG",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -221,7 +154,7 @@
    ]
   },
   {
-   "ticker": "JHX",
+   "ticker": "RMD",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -229,7 +162,7 @@
    ]
   },
   {
-   "ticker": "VTRS",
+   "ticker": "VRSK",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -237,7 +170,31 @@
    ]
   },
   {
-   "ticker": "KIM",
+   "ticker": "THC",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "LFST",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "PKG",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "IHI",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -261,39 +218,7 @@
    ]
   },
   {
-   "ticker": "BALL",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "TTEK",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SLAB",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "TREX",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "AVY",
+   "ticker": "JKHY",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -303,8 +228,8 @@
  ],
  "universo": {
   "snapshot": 1127,
-  "listado_candidatos": 57,
-  "listado_setups": 143,
+  "listado_candidatos": 81,
+  "listado_setups": 232,
   "listado_cobertura_pct": 100.0
  }
 }
