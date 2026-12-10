@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-08 18:02:34 (Hora Colombia)",
+ "checked_at": "2026-12-09 21:02:40 (Hora Colombia)",
  "regime": {
   "regime": "NEUTRAL",
   "icon": "🟡",
   "advice": "Mercado en transición — solo señales de máxima calidad (RS alto).",
-  "spy_price": 724.36,
-  "spy_sma200": 732.84,
-  "spy_vs_sma200_pct": -1.16,
-  "drawdown_52w_pct": -7.02,
+  "spy_price": 724.63,
+  "spy_sma200": 733.05,
+  "spy_vs_sma200_pct": -1.15,
+  "drawdown_52w_pct": -6.99,
   "realized_vol_20d": 26.5
  },
  "confirmed": 0,
- "session_ref": "2026-12-08",
+ "session_ref": "2026-12-09",
  "reglas": {
   "bracket": "ALBA 2/4",
   "max_nuevas": 5,
@@ -26,15 +26,7 @@
  "signals": [],
  "watchlist": [
   {
-   "ticker": "CROX",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "GRMN",
+   "ticker": "NXPI",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -42,7 +34,23 @@
    ]
   },
   {
-   "ticker": "CCL",
+   "ticker": "WTS",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: ya tiene una alerta abierta"
+   ]
+  },
+  {
+   "ticker": "TOST",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Technology"
+   ]
+  },
+  {
+   "ticker": "WM",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -50,7 +58,7 @@
    ]
   },
   {
-   "ticker": "MDLZ",
+   "ticker": "HD",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -58,19 +66,11 @@
    ]
   },
   {
-   "ticker": "AAPL",
+   "ticker": "FAST",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "RCL",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
+    "Riesgo: tope de 2 posiciones en Industrials"
    ]
   },
   {
@@ -82,15 +82,7 @@
    ]
   },
   {
-   "ticker": "NDSN",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: ya tiene una alerta abierta"
-   ]
-  },
-  {
-   "ticker": "AIZ",
+   "ticker": "CL",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -98,7 +90,79 @@
    ]
   },
   {
-   "ticker": "AMZN",
+   "ticker": "BMI",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: ya tiene una alerta abierta"
+   ]
+  },
+  {
+   "ticker": "AOS",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "POOL",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "SPG",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "VRTX",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "NBIX",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "FTV",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "SHW",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "PPG",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "LIN",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -114,7 +178,7 @@
    ]
   },
   {
-   "ticker": "APG",
+   "ticker": "CUZ",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -122,7 +186,7 @@
    ]
   },
   {
-   "ticker": "BRK/B",
+   "ticker": "SCL",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -130,39 +194,7 @@
    ]
   },
   {
-   "ticker": "TGTX",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "AFL",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "GLOB",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "IGRO",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: liquidez 4.6 M USD/día < 5"
-   ]
-  },
-  {
-   "ticker": "SCHD",
+   "ticker": "HDEF",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -170,66 +202,34 @@
    ]
   },
   {
-   "ticker": "VIG",
+   "ticker": "FBIN",
    "setup": "RETROCESO",
    "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "VIGI",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "VONV",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "IWD",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "IVE",
-   "setup": "RETROCESO",
-   "origen": "Listado",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "FERG",
+   "ticker": "TLN",
    "setup": "RETROCESO",
-   "origen": "Listado",
+   "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "GMAB",
+   "ticker": "CGDG",
    "setup": "RETROCESO",
-   "origen": "Listado",
+   "origen": "Universo principal",
    "failed": [
-    "Calidad"
+    "Riesgo: RS < 60 en régimen neutral"
    ]
   }
  ],
  "universo": {
   "snapshot": 1127,
-  "listado_candidatos": 59,
-  "listado_setups": 212,
+  "listado_candidatos": 2,
+  "listado_setups": 37,
   "listado_cobertura_pct": 100.0
  }
 }
