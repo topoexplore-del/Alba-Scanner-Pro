@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-10 23:53:14 (Hora Colombia)",
+ "checked_at": "2026-12-11 23:54:55 (Hora Colombia)",
  "regime": {
   "regime": "NEUTRAL",
   "icon": "🟡",
   "advice": "Mercado en transición — solo señales de máxima calidad (RS alto).",
-  "spy_price": 703.5,
-  "spy_sma200": 733.13,
-  "spy_vs_sma200_pct": -4.04,
-  "drawdown_52w_pct": -9.7,
-  "realized_vol_20d": 27.6
+  "spy_price": 705.29,
+  "spy_sma200": 733.24,
+  "spy_vs_sma200_pct": -3.81,
+  "drawdown_52w_pct": -9.47,
+  "realized_vol_20d": 27.7
  },
- "confirmed": 0,
- "session_ref": "2026-12-10",
+ "confirmed": 1,
+ "session_ref": "2026-12-11",
  "reglas": {
   "bracket": "ALBA 2/4",
   "max_nuevas": 5,
@@ -23,204 +23,279 @@
    "IMPULSO"
   ]
  },
- "signals": [],
+ "signals": [
+  {
+   "ticker": "IDXX",
+   "name": "IDEXX Laboratories, In",
+   "sector": "Healthcare",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "setup_desc": "Tendencia alcista intacta; el precio volvió a la EMA20 en los últimos 3 días y hoy gira al alza (vela verde, RSI subiendo, RSI 40–60). Es la entrada más temprana.",
+   "composite": 74,
+   "prob": 33.5,
+   "stats": {
+    "calibrada": true,
+    "fuente": "backtest del protocolo (2022-10-13 → 2026-12-11)",
+    "n": 10509,
+    "p_tp": 33.5,
+    "p_tp_ic95": [
+     32.6,
+     34.4
+    ],
+    "acierto": 38.2,
+    "ret_medio": 0.298,
+    "ret_medio_oos": 0.524,
+    "dias_medios": 15.0,
+    "le_gana_al_azar": false,
+    "en_vivo": {
+     "n": 24,
+     "acierto": 12.5,
+     "p_tp": 12.5,
+     "expectativa_pct": -2.8
+    }
+   },
+   "sizing": {
+    "stop_pct": 5.27,
+    "objetivo_pct": 10.54,
+    "riesgo_pct_capital": 1.0,
+    "posicion_pct_capital": 19.0,
+    "acciones_por_10k": 2
+   },
+   "reglas": {
+    "bracket": "ALBA 2/4",
+    "fill_window": 5,
+    "expiry": 45
+   },
+   "fg": {
+    "earliness": 60,
+    "earliness_lab": "FRESCO",
+    "not_temprano": true,
+    "fase": "Acumulación",
+    "markov": 2,
+    "markov_lab": "BULLISH",
+    "dif_ema": -22.28,
+    "calidad": "BUENO",
+    "upside": 4.6
+   },
+   "buffett": 80,
+   "mos": -87.5,
+   "rs_rank": 99,
+   "asof": "2026-12-11",
+   "price": 710.58,
+   "live": null,
+   "status": {
+    "icon": "❔",
+    "label": "SIN COTIZACIÓN",
+    "note": "no se pudo validar el precio actual — verifica antes de operar"
+   },
+   "max_chase": 714.3,
+   "zones": {
+    "entry": 705.01,
+    "sl": 667.87,
+    "tp": 779.29,
+    "tp1": null,
+    "tp2": 779.29,
+    "atr": 18.5704
+   }
+  }
+ ],
  "watchlist": [
   {
-   "ticker": "KHC",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "ANF",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "CGSD",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "LION",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "ISTB",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "RPD",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "PAYO",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "EVSD",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "CAOS",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "LDUR",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "ATHM",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SPSB",
+   "ticker": "SEZL",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
+    "Riesgo: ya tiene una alerta abierta"
    ]
   },
   {
-   "ticker": "SUSB",
+   "ticker": "CBOE",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
+    "Riesgo: tope de 2 posiciones en Financial Services"
    ]
   },
   {
-   "ticker": "VCSH",
+   "ticker": "EXPD",
    "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "ABNB",
-   "setup": "IMPULSO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "ADP",
-   "setup": "IMPULSO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "GD",
-   "setup": "IMPULSO",
    "origen": "Universo principal",
    "failed": [
     "Riesgo: tope de 2 posiciones en Industrials"
    ]
   },
   {
-   "ticker": "PBA",
-   "setup": "IMPULSO",
+   "ticker": "EAT",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "ICE",
-   "setup": "IMPULSO",
+   "ticker": "ANET",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Technology"
+   ]
+  },
+  {
+   "ticker": "QLYS",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Technology"
+   ]
+  },
+  {
+   "ticker": "AMGN",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "FWONK",
-   "setup": "IMPULSO",
+   "ticker": "DG",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "AHR",
-   "setup": "IMPULSO",
+   "ticker": "CVLT",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "HACK",
-   "setup": "IMPULSO",
+   "ticker": "NBIX",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
+    "Calidad"
    ]
   },
   {
-   "ticker": "COR",
-   "setup": "IMPULSO",
-   "origen": "Listado",
+   "ticker": "CR",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Industrials"
+   ]
+  },
+  {
+   "ticker": "DLTR",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "VRSK",
-   "setup": "IMPULSO",
-   "origen": "Listado",
+   "ticker": "SPG",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "ONC",
-   "setup": "IMPULSO",
-   "origen": "Listado",
+   "ticker": "WDFC",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ARMK",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "BJRI",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "EW",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "WELL",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ZBH",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "BXP",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ADPT",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "COMP",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "RLAY",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "SEPN",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "GKOS",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
    "failed": [
     "Calidad"
    ]
@@ -228,8 +303,8 @@
  ],
  "universo": {
   "snapshot": 1127,
-  "listado_candidatos": 22,
-  "listado_setups": 73,
+  "listado_candidatos": 105,
+  "listado_setups": 204,
   "listado_cobertura_pct": 100.0
  }
 }
