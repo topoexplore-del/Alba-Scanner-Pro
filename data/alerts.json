@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-16 00:31:56 (Hora Colombia)",
+ "checked_at": "2026-12-16 20:58:59 (Hora Colombia)",
  "regime": {
   "regime": "NEUTRAL",
   "icon": "🟡",
   "advice": "Mercado en transición — solo señales de máxima calidad (RS alto).",
-  "spy_price": 688.53,
-  "spy_sma200": 733.36,
-  "spy_vs_sma200_pct": -6.11,
-  "drawdown_52w_pct": -11.62,
-  "realized_vol_20d": 27.5
+  "spy_price": 696.09,
+  "spy_sma200": 733.47,
+  "spy_vs_sma200_pct": -5.1,
+  "drawdown_52w_pct": -10.65,
+  "realized_vol_20d": 27.8
  },
- "confirmed": 0,
- "session_ref": "2026-12-15",
+ "confirmed": 1,
+ "session_ref": "2026-12-16",
  "reglas": {
   "bracket": "ALBA 2/4",
   "max_nuevas": 5,
@@ -23,18 +23,165 @@
    "IMPULSO"
   ]
  },
- "signals": [],
+ "signals": [
+  {
+   "ticker": "ICF",
+   "name": "iShares Select U.S. RE",
+   "sector": "ETF",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "setup_desc": "Tendencia alcista intacta; el precio volvió a la EMA20 en los últimos 3 días y hoy gira al alza (vela verde, RSI subiendo, RSI 40–60). Es la entrada más temprana.",
+   "composite": 10,
+   "prob": 33.3,
+   "stats": {
+    "calibrada": true,
+    "fuente": "backtest del protocolo (2022-10-19 → 2026-12-16)",
+    "n": 10552,
+    "p_tp": 33.3,
+    "p_tp_ic95": [
+     32.4,
+     34.2
+    ],
+    "acierto": 38.0,
+    "ret_medio": 0.27,
+    "ret_medio_oos": 0.456,
+    "dias_medios": 15.0,
+    "le_gana_al_azar": false,
+    "en_vivo": {
+     "n": 26,
+     "acierto": 11.5,
+     "p_tp": 11.5,
+     "expectativa_pct": -2.96
+    }
+   },
+   "sizing": {
+    "stop_pct": 2.64,
+    "objetivo_pct": 5.25,
+    "riesgo_pct_capital": 1.0,
+    "posicion_pct_capital": 37.9,
+    "acciones_por_10k": 56
+   },
+   "reglas": {
+    "bracket": "ALBA 2/4",
+    "fill_window": 5,
+    "expiry": 45
+   },
+   "fg": {
+    "earliness": 95,
+    "earliness_lab": "TEMPRANO",
+    "not_temprano": false,
+    "fase": "Espera",
+    "markov": 2,
+    "markov_lab": "BULLISH",
+    "dif_ema": -1.59,
+    "calidad": "DÉBIL",
+    "upside": 3.9
+   },
+   "buffett": 0,
+   "mos": null,
+   "rs_rank": 81,
+   "asof": "2026-12-16",
+   "price": 66.94,
+   "live": null,
+   "status": {
+    "icon": "❔",
+    "label": "SIN COTIZACIÓN",
+    "note": "no se pudo validar el precio actual — verifica antes de operar"
+   },
+   "max_chase": 67.12,
+   "zones": {
+    "entry": 66.68,
+    "sl": 64.92,
+    "tp": 70.18,
+    "tp1": null,
+    "tp2": 70.18,
+    "atr": 0.8769
+   }
+  }
+ ],
  "watchlist": [
   {
-   "ticker": "CBOE",
+   "ticker": "QNST",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Riesgo: tope de 2 posiciones en Financial Services"
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "CPAY",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "IBM",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ABNB",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "DGX",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Healthcare"
+   ]
+  },
+  {
+   "ticker": "IDXX",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: ya tiene una alerta abierta"
+   ]
+  },
+  {
+   "ticker": "A",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: ya tiene una alerta abierta"
    ]
   },
   {
    "ticker": "CVLT",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "CR",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en Industrials"
+   ]
+  },
+  {
+   "ticker": "DLTR",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "PG",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -50,7 +197,7 @@
    ]
   },
   {
-   "ticker": "OKTA",
+   "ticker": "BJRI",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -58,7 +205,7 @@
    ]
   },
   {
-   "ticker": "CCI",
+   "ticker": "APG",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -66,7 +213,7 @@
    ]
   },
   {
-   "ticker": "TSN",
+   "ticker": "CRL",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -74,15 +221,7 @@
    ]
   },
   {
-   "ticker": "CIBR",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "NET",
+   "ticker": "WELL",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -90,9 +229,25 @@
    ]
   },
   {
-   "ticker": "ZS",
+   "ticker": "FWONK",
    "setup": "RETROCESO",
    "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ELVN",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "CSRE",
+   "setup": "RETROCESO",
+   "origen": "Listado",
    "failed": [
     "Calidad"
    ]
@@ -106,26 +261,34 @@
    ]
   },
   {
+   "ticker": "VTIP",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en ETF"
+   ]
+  },
+  {
+   "ticker": "STIP",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en ETF"
+   ]
+  },
+  {
    "ticker": "SARO",
    "setup": "IMPULSO",
    "origen": "Universo principal",
    "failed": [
     "Tendencia"
    ]
-  },
-  {
-   "ticker": "VNO",
-   "setup": "IMPULSO",
-   "origen": "Universo principal",
-   "failed": [
-    "Calidad"
-   ]
   }
  ],
  "universo": {
-  "snapshot": 1127,
-  "listado_candidatos": 0,
-  "listado_setups": 0,
+  "snapshot": 1126,
+  "listado_candidatos": 1,
+  "listado_setups": 16,
   "listado_cobertura_pct": 100.0
  }
 }
