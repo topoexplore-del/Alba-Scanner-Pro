@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16 20:58:59 (Hora Colombia)",
+ "checked_at": "2026-12-16 21:25:39 (Hora Colombia)",
  "regime": {
   "regime": "NEUTRAL",
   "icon": "🟡",
@@ -25,26 +25,26 @@
  },
  "signals": [
   {
-   "ticker": "ICF",
-   "name": "iShares Select U.S. RE",
+   "ticker": "SUB",
+   "name": "iShares Short-Term Nat",
    "sector": "ETF",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "setup_desc": "Tendencia alcista intacta; el precio volvió a la EMA20 en los últimos 3 días y hoy gira al alza (vela verde, RSI subiendo, RSI 40–60). Es la entrada más temprana.",
-   "composite": 10,
+   "composite": 0,
    "prob": 33.3,
    "stats": {
     "calibrada": true,
     "fuente": "backtest del protocolo (2022-10-19 → 2026-12-16)",
-    "n": 10552,
+    "n": 10401,
     "p_tp": 33.3,
     "p_tp_ic95": [
      32.4,
      34.2
     ],
     "acierto": 38.0,
-    "ret_medio": 0.27,
-    "ret_medio_oos": 0.456,
+    "ret_medio": 0.276,
+    "ret_medio_oos": 0.463,
     "dias_medios": 15.0,
     "le_gana_al_azar": false,
     "en_vivo": {
@@ -55,11 +55,11 @@
     }
    },
    "sizing": {
-    "stop_pct": 2.64,
-    "objetivo_pct": 5.25,
+    "stop_pct": 0.32,
+    "objetivo_pct": 0.65,
     "riesgo_pct_capital": 1.0,
-    "posicion_pct_capital": 37.9,
-    "acciones_por_10k": 56
+    "posicion_pct_capital": 100.0,
+    "acciones_por_10k": 294
    },
    "reglas": {
     "bracket": "ALBA 2/4",
@@ -70,32 +70,32 @@
     "earliness": 95,
     "earliness_lab": "TEMPRANO",
     "not_temprano": false,
-    "fase": "Espera",
-    "markov": 2,
-    "markov_lab": "BULLISH",
-    "dif_ema": -1.59,
-    "calidad": "DÉBIL",
-    "upside": 3.9
+    "fase": "Acumulación",
+    "markov": 3,
+    "markov_lab": "STRONG",
+    "dif_ema": -0.41,
+    "calidad": null,
+    "upside": 0.5
    },
    "buffett": 0,
    "mos": null,
-   "rs_rank": 81,
+   "rs_rank": 69,
    "asof": "2026-12-16",
-   "price": 66.94,
+   "price": 105.47,
    "live": null,
    "status": {
     "icon": "❔",
     "label": "SIN COTIZACIÓN",
     "note": "no se pudo validar el precio actual — verifica antes de operar"
    },
-   "max_chase": 67.12,
+   "max_chase": 105.51,
    "zones": {
-    "entry": 66.68,
-    "sl": 64.92,
-    "tp": 70.18,
+    "entry": 105.42,
+    "sl": 105.08,
+    "tp": 106.1,
     "tp1": null,
-    "tp2": 70.18,
-    "atr": 0.8769
+    "tp2": 106.1,
+    "atr": 0.1705
    }
   }
  ],
@@ -245,27 +245,11 @@
    ]
   },
   {
-   "ticker": "CSRE",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SUB",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
    "ticker": "VTIP",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
+    "Calidad"
    ]
   },
   {
@@ -273,22 +257,54 @@
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
+    "Calidad"
    ]
   },
   {
-   "ticker": "SARO",
-   "setup": "IMPULSO",
+   "ticker": "ICF",
+   "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
-    "Tendencia"
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "MSI",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "HCA",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "HAS",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "LH",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
    ]
   }
  ],
  "universo": {
-  "snapshot": 1126,
-  "listado_candidatos": 1,
-  "listado_setups": 16,
+  "snapshot": 1110,
+  "listado_candidatos": 23,
+  "listado_setups": 59,
   "listado_cobertura_pct": 100.0
  }
 }
