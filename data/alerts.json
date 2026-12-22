@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-21 21:45:09 (Hora Colombia)",
+ "checked_at": "2026-12-21 22:21:48 (Hora Colombia)",
  "regime": {
   "regime": "NEUTRAL",
   "icon": "🟡",
   "advice": "Mercado en transición — solo señales de máxima calidad (RS alto).",
-  "spy_price": 731.55,
+  "spy_price": 731.48,
   "spy_sma200": 731.88,
   "spy_vs_sma200_pct": -0.05,
   "drawdown_52w_pct": -5.8,
@@ -26,7 +26,23 @@
  "signals": [],
  "watchlist": [
   {
+   "ticker": "ABNB",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
    "ticker": "LMT",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "LNG",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -50,6 +66,14 @@
    ]
   },
   {
+   "ticker": "PAG",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
    "ticker": "CME",
    "setup": "RETROCESO",
    "origen": "Universo principal",
@@ -66,7 +90,23 @@
    ]
   },
   {
+   "ticker": "ECL",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
    "ticker": "MCK",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "VTR",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -90,7 +130,7 @@
    ]
   },
   {
-   "ticker": "LNG",
+   "ticker": "HR",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -98,17 +138,89 @@
    ]
   },
   {
-   "ticker": "PAG",
+   "ticker": "AER",
    "setup": "RETROCESO",
-   "origen": "Universo principal",
+   "origen": "Listado",
    "failed": [
     "Calidad"
    ]
   },
   {
-   "ticker": "ABNB",
+   "ticker": "SNY",
    "setup": "RETROCESO",
-   "origen": "Universo principal",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ELAN",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "AMH",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "RXO",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "VVV",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "HTHT",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "OHI",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "RELX",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "OGS",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "WMG",
+   "setup": "RETROCESO",
+   "origen": "Listado",
    "failed": [
     "Calidad"
    ]
@@ -227,9 +339,9 @@
   }
  ],
  "universo": {
-  "snapshot": 1103,
+  "snapshot": 1125,
   "listado_candidatos": 54,
-  "listado_setups": 143,
+  "listado_setups": 145,
   "listado_cobertura_pct": 100.0
  }
 }
