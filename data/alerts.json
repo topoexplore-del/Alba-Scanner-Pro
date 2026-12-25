@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-23 20:05:27 (Hora Colombia)",
+ "checked_at": "2026-12-24 19:53:51 (Hora Colombia)",
  "regime": {
   "regime": "BULL",
   "icon": "🟢",
   "advice": "Mercado alcista — señales LONG operan con criterios normales.",
-  "spy_price": 734.44,
-  "spy_sma200": 732.2,
-  "spy_vs_sma200_pct": 0.31,
-  "drawdown_52w_pct": -5.42,
-  "realized_vol_20d": 21.1
+  "spy_price": 740.23,
+  "spy_sma200": 732.85,
+  "spy_vs_sma200_pct": 1.01,
+  "drawdown_52w_pct": -4.68,
+  "realized_vol_20d": 21.2
  },
- "confirmed": 1,
- "session_ref": "2026-12-23",
+ "confirmed": 0,
+ "session_ref": "2026-12-24",
  "reglas": {
   "bracket": "ALBA 2/4",
   "max_nuevas": 5,
@@ -23,85 +23,18 @@
    "IMPULSO"
   ]
  },
- "signals": [
-  {
-   "ticker": "A",
-   "name": "Agilent Technologies, ",
-   "sector": "Healthcare",
-   "setup": "IMPULSO",
-   "origen": "Universo principal",
-   "setup_desc": "Momentum confirmado (réplica técnica del 4/4 de FigAnd) con filtro anti-extensión.",
-   "composite": 69,
-   "prob": 33.6,
-   "stats": {
-    "calibrada": true,
-    "fuente": "backtest del protocolo (2022-10-26 → 2026-12-23)",
-    "n": 7748,
-    "p_tp": 33.6,
-    "p_tp_ic95": [
-     32.5,
-     34.6
-    ],
-    "acierto": 37.7,
-    "ret_medio": 0.305,
-    "ret_medio_oos": 0.842,
-    "dias_medios": 14.9,
-    "le_gana_al_azar": false,
-    "en_vivo": {
-     "n": 19,
-     "acierto": 15.8,
-     "p_tp": 10.5,
-     "expectativa_pct": -1.24
-    }
-   },
-   "sizing": {
-    "stop_pct": 4.95,
-    "objetivo_pct": 9.91,
-    "riesgo_pct_capital": 1.0,
-    "posicion_pct_capital": 20.2,
-    "acciones_por_10k": 11
-   },
-   "reglas": {
-    "bracket": "ALBA 2/4",
-    "fill_window": 5,
-    "expiry": 45
-   },
-   "fg": {
-    "earliness": 90,
-    "earliness_lab": "TEMPRANO",
-    "not_temprano": false,
-    "fase": "Señal activa",
-    "markov": 3,
-    "markov_lab": "STRONG",
-    "dif_ema": -25.42,
-    "calidad": "REGULAR",
-    "upside": 9.4
-   },
-   "buffett": 85,
-   "mos": -69.4,
-   "rs_rank": 76,
-   "asof": "2026-12-23",
-   "price": 183.83,
-   "live": null,
-   "status": {
-    "icon": "❔",
-    "label": "SIN COTIZACIÓN",
-    "note": "no se pudo validar el precio actual — verifica antes de operar"
-   },
-   "max_chase": 184.73,
-   "zones": {
-    "entry": 182.47,
-    "sl": 173.43,
-    "tp": 200.56,
-    "tp1": null,
-    "tp2": 200.56,
-    "atr": 4.5227
-   }
-  }
- ],
+ "signals": [],
  "watchlist": [
   {
-   "ticker": "PSA",
+   "ticker": "A",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: ya tiene una alerta abierta"
+   ]
+  },
+  {
+   "ticker": "ETON",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -109,7 +42,7 @@
    ]
   },
   {
-   "ticker": "TGLS",
+   "ticker": "WTRG",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
@@ -117,11 +50,35 @@
    ]
   },
   {
-   "ticker": "TSN",
+   "ticker": "EW",
    "setup": "RETROCESO",
    "origen": "Universo principal",
    "failed": [
     "Calidad"
+   ]
+  },
+  {
+   "ticker": "CALY",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ADPT",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "JPIE",
+   "setup": "RETROCESO",
+   "origen": "Universo principal",
+   "failed": [
+    "Riesgo: tope de 2 posiciones en ETF"
    ]
   },
   {
@@ -133,15 +90,15 @@
    ]
   },
   {
-   "ticker": "DFSD",
+   "ticker": "SN",
    "setup": "RETROCESO",
-   "origen": "Universo principal",
+   "origen": "Listado",
    "failed": [
-    "Riesgo: ya tiene una alerta abierta"
+    "Calidad"
    ]
   },
   {
-   "ticker": "SN",
+   "ticker": "IBB",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -157,7 +114,7 @@
    ]
   },
   {
-   "ticker": "YUM",
+   "ticker": "AWK",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -173,7 +130,39 @@
    ]
   },
   {
-   "ticker": "CSL",
+   "ticker": "LH",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "IOT",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "BBIO",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "ZETA",
+   "setup": "RETROCESO",
+   "origen": "Listado",
+   "failed": [
+    "Calidad"
+   ]
+  },
+  {
+   "ticker": "TFX",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -189,7 +178,7 @@
    ]
   },
   {
-   "ticker": "CZR",
+   "ticker": "IAGG",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -197,7 +186,7 @@
    ]
   },
   {
-   "ticker": "SPTS",
+   "ticker": "SLAB",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -205,7 +194,7 @@
    ]
   },
   {
-   "ticker": "DFTX",
+   "ticker": "FCN",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -213,7 +202,7 @@
    ]
   },
   {
-   "ticker": "UNFI",
+   "ticker": "REPL",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -221,7 +210,7 @@
    ]
   },
   {
-   "ticker": "AMLX",
+   "ticker": "MIDD",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
@@ -229,82 +218,18 @@
    ]
   },
   {
-   "ticker": "CARY",
+   "ticker": "TXNM",
    "setup": "RETROCESO",
    "origen": "Listado",
    "failed": [
     "Calidad"
-   ]
-  },
-  {
-   "ticker": "LDUR",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SCHJ",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "SMIN",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "VLRS",
-   "setup": "RETROCESO",
-   "origen": "Listado",
-   "failed": [
-    "Calidad"
-   ]
-  },
-  {
-   "ticker": "IGSB",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "BSCT",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "SPSB",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
-   ]
-  },
-  {
-   "ticker": "NEAR",
-   "setup": "RETROCESO",
-   "origen": "Universo principal",
-   "failed": [
-    "Riesgo: tope de 2 posiciones en ETF"
    ]
   }
  ],
  "universo": {
-  "snapshot": 1125,
-  "listado_candidatos": 22,
-  "listado_setups": 86,
+  "snapshot": 1124,
+  "listado_candidatos": 44,
+  "listado_setups": 109,
   "listado_cobertura_pct": 100.0
  }
 }
